@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/java-test-task.iml" filepath="$PROJECT_DIR$/java-test-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/library/library.iml" filepath="$PROJECT_DIR$/library/library.iml" />
+      <module fileurl="file://$PROJECT_DIR$/two_pointers/two_pointers.iml" filepath="$PROJECT_DIR$/two_pointers/two_pointers.iml" />
+      <module fileurl="file://$PROJECT_DIR$/two_sums/two_sums.iml" filepath="$PROJECT_DIR$/two_sums/two_sums.iml" />
+      <module fileurl="file://$PROJECT_DIR$/word_counter/word_counter.iml" filepath="$PROJECT_DIR$/word_counter/word_counter.iml" />
+    </modules>
+  </component>
+</project>
